@@ -10,6 +10,7 @@ namespace Game_sample
         private GraphicsDeviceManager _graphics;
         private SpriteBatch _spriteBatch;
         private int gg;
+        private int cg;
         public Game1()
         {
             _graphics = new GraphicsDeviceManager(this);
