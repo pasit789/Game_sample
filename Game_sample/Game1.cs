@@ -12,6 +12,8 @@ namespace Game_sample
         private int gg;
         private int cg;
         private int ag;
+
+        void PlayerJump() { /* code for jump */ }
         public Game1()
         {
             _graphics = new GraphicsDeviceManager(this);
