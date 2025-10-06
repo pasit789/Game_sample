@@ -1,6 +1,7 @@
 ﻿using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
+using System.Runtime.CompilerServices;
 
 namespace Game_sample
 {
@@ -8,7 +9,7 @@ namespace Game_sample
     {
         private GraphicsDeviceManager _graphics;
         private SpriteBatch _spriteBatch;
-
+        private int gg;
         public Game1()
         {
             _graphics = new GraphicsDeviceManager(this);
